@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun with JS</title>
+</head>
+<style>
+    body {
+  padding: 25px;
+  background-color: white;
+  color: black;
+  font-size: 25px;
+}
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+
+#myDiv {
+    width: 100%;
+    height: 300px;
+}
+</style>
+<body>
+    <center>
+        <h1>Fun with JavaScript</h1>
+        <hr>
+    </center>
+    <br>
+    <h2>Click on below button to toggle to the dark and light mode</h2>
+    <button onclick="toggleFunction()" style="height: 40px; border-radius: 15px; width: 300px;">Click here to change the Theme</button>
+    <br><br>
+    <hr>
+    <br>
+    <h2>Changing the Background Color of DIV</h2>
+    <div id="myDIV" style="background-color: brown; color: white;">
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+    </div>
+<br><br>
+<h2>Click on below button to Change the Background Color of DIV</h2>
+    <button onclick="changeBG()" style="height: 40px; border-radius: 15px; width: 300px;">Click here to change the Background Color</button>
+<br><br>
+<hr>
+<br>
+<h2>Below button will show the Fact on Hover:</h2>
+<br>
+<button id="myButton" style="height: 40px; border-radius: 15px; width: 300px;">Hover over me!</button>
+<br><br>
+<hr>
+<br>
+    <script>
+function toggleFunction() {
+   var element = document.body;
+   element.classList.toggle("dark-mode");
+}
+function changeBG() {
+  document.getElementById("myDIV").style.backgroundColor = "black";
+}
+const button = document.getElementById('myButton');
+
+button.addEventListener('mouseover', () => {
+    alert("English has Seven Alphabets");
+});
+    </script>
+</body>
+</html>
